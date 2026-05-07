@@ -51,6 +51,7 @@ public class SortingAlgorithm {
      * Space Complexity: O(1)
      */
     public static void insertionSort(int[] arr) {
+        System.out.println("Insertion Sort");
         int n = arr.length;
         for (int i = 1; i < n; i++) {
             int key = arr[i];
