@@ -71,6 +71,7 @@ public class SortingAlgorithm {
      * Space Complexity: O(n)
      */
     public static void mergeSort(int[] arr) {
+        System.out.println("Merge Sort...");
         if (arr.length < 2) {
             return;
         }
